@@ -1,0 +1,10 @@
+
+{
+  "appId": "com.unordinary.app",
+  "appName": "Unordinary",
+  "webDir": "www",
+  "server": {
+    "url": "https://timetounordinory.vercel.app",
+    "cleartext": false
+  }
+}
